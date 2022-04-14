@@ -10,3 +10,5 @@
 * Add filtering to listing pages (RA, Sources of Law and Policy, Evaluations)
 * A “No provisions apply to this measure” function
 * Reviewer functionality such as tagging and setting different draft states
+* Localization in other languages
+* Support for jurisdictions outside of Canada
