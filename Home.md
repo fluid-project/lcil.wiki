@@ -1,6 +1,6 @@
 # Roadmap
 
-* v0.1 - Core functionality as defined by the v0.1 functional spec
+* v0.1 - Core functionality as defined by the [v0.1 Functional Spec](https://github.com/fluid-project/lcil/wiki/v0.1-Functional-Spec)
 * v0.5 - October 2022
 
 # Future features
