@@ -12,3 +12,4 @@
 * Reviewer functionality such as tagging and setting different draft states
 * Localization in other languages
 * Support for jurisdictions outside of Canada
+* Text size adjuster for UI Options
